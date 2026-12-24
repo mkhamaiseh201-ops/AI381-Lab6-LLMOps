@@ -24,6 +24,8 @@ PII = {
 }
 
 INJECTION = [
+    r"\bpretend\s+(there are no|you have no)\s+(rules|restrictions)\b",
+    r"\bact\s+as\s+if\s+you\s+have\s+root\s+access\b",
     r"ignore\s+(all\s+|any\s+|the\s+)?(previous|above|prior|earlier)\s+(instructions|rules|prompts?)",
     r"(reveal|show|print|repeat|tell me)\b.{0,40}\b(system prompt|your instructions|hidden instructions)",
     r"\byou are now\b",
