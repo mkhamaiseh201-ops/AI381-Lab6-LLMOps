@@ -1,0 +1,38 @@
+{
+  "summary": {
+    "questions": 3,
+    "exact_match": 1.0,
+    "judge": null,
+    "exact_by_language": {
+      "en": 1.0,
+      "ar": 1.0
+    },
+    "threshold": 0.7
+  },
+  "results": [
+    {
+      "id": "q01",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": null,
+      "answer": "The Fiber 100 plan costs 25 JOD per month. [Source: 01_plans.md]"
+    },
+    {
+      "id": "q02",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": null,
+      "answer": "The DSL plan offers speeds up to 24 Mbps. [Source: 01_plans.md]"
+    },
+    {
+      "id": "q16",
+      "lang": "ar",
+      "type": "rag",
+      "exact": true,
+      "judge": null,
+      "answer": "تكلفة باقة الألياف 100 شهرياً هي 25 دينار."
+    }
+  ]
+}
