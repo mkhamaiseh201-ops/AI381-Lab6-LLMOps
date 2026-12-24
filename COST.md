@@ -42,3 +42,12 @@ Fill this table from `python -m llm.benchmark` (laptop, your model on CPU or GPU
 
 Scale to zero means the cloud LLM costs nothing while idle, but the first request after idle waits
 for a cold start (minutes for a large image): that trade-off belongs in your reflection.
+## Local LLM Benchmark
+
+Model: qwen2.5:3b
+Resources: 2 vCPU, 4 GiB RAM
+
+| Concurrency | TTFT Median | TTFT Worst | Tokens/s | Cost per 1M |
+|---|---|---|---|---|
+| 1 | 0.13s | 0.14s | 9.3 | $6.48 |
+| 4 | 0.26s | 0.38s | 9.0 | $6.65 |
