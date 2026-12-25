@@ -51,3 +51,8 @@ Resources: 2 vCPU, 4 GiB RAM
 |---|---|---|---|---|
 | 1 | 0.13s | 0.14s | 9.3 | $6.48 |
 | 4 | 0.26s | 0.38s | 9.0 | $6.65 |
+###agent /API benchmark (port 8003)
+| Concurrency | TTFT median (s) | TTFT worst (s) | Tokens/s (all requests) | $ per 1M tokens |
+|---|---|---|---|---|
+| 1 | 0.22 | 0.29 | 6.5 | 9.29 |
+| 4 | 24.75 | 27.29 | 7.7 | 7.76 |
